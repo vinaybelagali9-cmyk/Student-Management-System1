@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/attendance.css">
+</head>
+<body>
+
+<header>
+    <h1>Attendance Management</h1>
+</header>
+
+<nav>
+    <a href="index.html">Dashboard</a>
+    <a href="students.html">Students</a>
+    <a href="attendance.html">Attendance</a>
+</nav>
+
+<main class="container">
+    <h2>Mark Student Attendance</h2>
+
+    <label for="attendanceDate">Select Date:</label>
+    <input type="date" id="attendanceDate">
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Status</th>
+                    <th>Attendance %</th>
+                </tr>
+            </thead>
+            <tbody id="attendanceTable"></tbody>
+        </table>
+    </div>
+
+    <button class="btn" id="saveAttendance">Save Attendance</button>
+
+    <h2>Monthly Attendance Report</h2>
+
+    <label for="reportMonth">Select Month:</label>
+    <input type="month" id="reportMonth">
+
+    <button class="btn" id="generateReport">Generate Report</button>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Present Days</th>
+                    <th>Absent Days</th>
+                    <th>Attendance %</th>
+                </tr>
+            </thead>
+            <tbody id="reportTable"></tbody>
+        </table>
+    </div>
+</main>
+
+<footer>
+    <p>Student Management System &copy; 2026</p>
+</footer>
+
+<script src="assets/js/attendance.js"></script>
+</body>
+</html>

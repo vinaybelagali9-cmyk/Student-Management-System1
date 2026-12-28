@@ -1,0 +1,45 @@
+
+#attendanceDate,
+#reportMonth {
+    max-width: 300px;
+    display: block;
+}
+
+.attendance-select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.present {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.absent {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.attendance-summary {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#saveAttendance {
+    background: #15803d;
+}
+
+#saveAttendance:hover {
+    background: #166534;
+}
+
+#generateReport {
+    background: #7c3aed;
+}
+
+#generateReport:hover {
+    background: #5b21b6;
+}
